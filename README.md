@@ -1,9 +1,5 @@
 # FUTURE_CS_01
-# 🛡️ OWASP Juice Shop Penetration Testing
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/44051034/110214870-76676300-7ecb-11eb-896e-c6e8e04e9083.png" width="200" alt="Juice Shop Logo">
-</p>
-
+# Task 1 : Penetration Testing on OWASP Juice Shop 
 <p align="center">
   <img src="https://img.shields.io/badge/Internship-Future%20Intern-blue?style=for-the-badge" alt="Future Intern">
   <img src="https://img.shields.io/badge/Skill-Cyber%20Security-red?style=for-the-badge" alt="Cyber Security">
@@ -58,6 +54,5 @@ During my internship at **Future Intern**, I conducted a comprehensive **Penetra
 
 ## 📁 Repository Structure
 ```text
-├── Screenshots/         # PoC (Proof of Concept) images
-├── Report/              # Full PDF Penetration Test Report
+├── Task one report              # Full PDF Penetration Test Report
 └── README.md            # Project Overview
